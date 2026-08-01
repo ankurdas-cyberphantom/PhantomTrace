@@ -1,0 +1,10 @@
+# Required for Windows Event Log import (Windows only)
+pywin32>=306
+
+# Optional - pretty terminal tables in search/case output.
+# Falls back to plain text if not installed.
+rich>=13.7.0
+
+# Optional - only needed for `case convert` (PDF export).
+markdown>=3.5
+xhtml2pdf>=0.2.15
